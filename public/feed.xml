@@ -5,9 +5,17 @@
     <link>https://support.claude.com/en/articles/12138966-release-notes</link>
     <description>Claude features and improvements.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:02:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:25:48 GMT</lastBuildDate>
     <generator>Release notes RSS generator</generator>
     <atom:link href="https://samjakubkiewit-rgb.github.io/ai-release-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude updates — December 1, 2026</title>
+      <link>https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa</link>
+      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Time spent in your monthly recap </p><p>The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see <a href="https://support.claude.com/en/articles/15672559-see-your-monthly-recap">See your monthly recap</a>.</p><p> </p><p>Claude for Apple Watch</p><p>You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It&#x27;s off by default on Enterprise plans and isn&#x27;t available in Claude for Intune or to some organizations. For requirements and setup, see <a href="https://support.claude.com/en/articles/18637277">Use Claude for Apple Watch</a>.</p><p> </p><h2>November 2026</h2>]]></description>
+      <content:encoded><![CDATA[<p>Time spent in your monthly recap </p><p>The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see <a href="https://support.claude.com/en/articles/15672559-see-your-monthly-recap">See your monthly recap</a>.</p><p> </p><p>Claude for Apple Watch</p><p>You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It&#x27;s off by default on Enterprise plans and isn&#x27;t available in Claude for Intune or to some organizations. For requirements and setup, see <a href="https://support.claude.com/en/articles/18637277">Use Claude for Apple Watch</a>.</p><p> </p><h2>November 2026</h2>]]></content:encoded>
+    </item>
     <item>
       <title>Claude updates — November 30, 2026</title>
       <link>https://support.claude.com/en/articles/12138966-release-notes#h_9d45d7ad69</link>
