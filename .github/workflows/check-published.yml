@@ -1,0 +1,22 @@
+name: Verify published feeds
+on:
+  push:
+    branches: [codex/verify-published-feeds]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import urllib.request, xml.etree.ElementTree as ET
+          base = 'https://samjakubkiewit-rgb.github.io/ai-release-notes-rss/'
+          for file in ('feed.xml', 'microsoft-365-copilot.xml', 'openai.xml'):
+              with urllib.request.urlopen(base + file, timeout=30) as response:
+                  root = ET.fromstring(response.read())
+                  channel = root.find('channel')
+                  items = channel.findall('item')
+                  print(file, 'HTTP', response.status, 'items', len(items), 'lastBuildDate', channel.findtext('lastBuildDate'), 'first', items[0].findtext('title') if items else 'NONE')
+                  if not items: raise SystemExit('Empty feed: ' + file)
+          PY
