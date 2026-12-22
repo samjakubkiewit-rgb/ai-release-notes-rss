@@ -2,571 +2,171 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Claude release notes</title>
-    <link>https://support.claude.com/en/articles/12138966-release-notes</link>
+    <link>https://claude.com/changelog</link>
     <description>Claude features and improvements.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:00:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:27:17 GMT</lastBuildDate>
     <generator>Release notes RSS generator</generator>
     <atom:link href="https://samjakubkiewit-rgb.github.io/ai-release-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Claude updates — December 1, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Time spent in your monthly recap </p><p>The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see <a href="https://support.claude.com/en/articles/15672559-see-your-monthly-recap">See your monthly recap</a>.</p><p> </p><p>Claude for Apple Watch</p><p>You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It&#x27;s off by default on Enterprise plans and isn&#x27;t available in Claude for Intune or to some organizations. For requirements and setup, see <a href="https://support.claude.com/en/articles/18637277">Use Claude for Apple Watch</a>.</p><p> </p><h2>November 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Time spent in your monthly recap </p><p>The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see <a href="https://support.claude.com/en/articles/15672559-see-your-monthly-recap">See your monthly recap</a>.</p><p> </p><p>Claude for Apple Watch</p><p>You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It&#x27;s off by default on Enterprise plans and isn&#x27;t available in Claude for Intune or to some organizations. For requirements and setup, see <a href="https://support.claude.com/en/articles/18637277">Use Claude for Apple Watch</a>.</p><p> </p><h2>November 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — November 30, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_9d45d7ad69</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Projects (beta) for Team and Enterprise plans</p><p>The new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects &quot;Keep disabled.&quot; For more information, see <a href="https://support.claude.com/en/articles/18672918">Turn on the new version of projects for your Team or Enterprise organization</a>. </p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Projects (beta) for Team and Enterprise plans</p><p>The new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects &quot;Keep disabled.&quot; For more information, see <a href="https://support.claude.com/en/articles/18672918">Turn on the new version of projects for your Team or Enterprise organization</a>. </p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — November 24, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Monthly recap is out of beta</p><p>The monthly recap (Reflect, in Settings) is now out of beta for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude for iOS and Android. Recaps can now draw on your Claude Code sessions and Claude Cowork tasks in the cloud, and you can delete your stored recaps from the page. For more information, see <a href="https://support.claude.com/en/articles/15672559-see-your-monthly-recap">See your monthly recap</a>.</p><p> </p><p>Install artifacts as apps (beta)</p><p>You can now install an artifact that Claude makes for you as an app on your Mac or Windows computer. It gets its own window and icon, opens like any other app, and can even interact with the operating system the way any other app might. This feature is currently in beta. For more information, see <a href="https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app">Install an app as an artifact</a>.</p><p> </p><p>Send files to connected apps and save files from them (beta)</p><p>Claude can now send a file to an app you&#x27;ve connected, or save a file that the app offers. File transfers with connectors are rolling out gradually in beta on Pro, Max, and Ultra plans, and on Team and Enterprise plans when an owner turns them on. For more information, see <a href="https://support.claude.com/en/articles/18534325">Send files to connected apps and save files from them</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Monthly recap is out of beta</p><p>The monthly recap (Reflect, in Settings) is now out of beta for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude for iOS and Android. Recaps can now draw on your Claude Code sessions and Claude Cowork tasks in the cloud, and you can delete your stored recaps from the page. For more information, see <a href="https://support.claude.com/en/articles/15672559-see-your-monthly-recap">See your monthly recap</a>.</p><p> </p><p>Install artifacts as apps (beta)</p><p>You can now install an artifact that Claude makes for you as an app on your Mac or Windows computer. It gets its own window and icon, opens like any other app, and can even interact with the operating system the way any other app might. This feature is currently in beta. For more information, see <a href="https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app">Install an app as an artifact</a>.</p><p> </p><p>Send files to connected apps and save files from them (beta)</p><p>Claude can now send a file to an app you&#x27;ve connected, or save a file that the app offers. File transfers with connectors are rolling out gradually in beta on Pro, Max, and Ultra plans, and on Team and Enterprise plans when an owner turns them on. For more information, see <a href="https://support.claude.com/en/articles/18534325">Send files to connected apps and save files from them</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — November 20, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_c2590a46af</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>A refreshed look for Claude Mobile</p><p>A refreshed look for Claude Mobile is rolling out gradually, starting with Claude for iOS. Your chats, projects, and plan stay the same. There&#x27;s nothing to turn on. Keep your app updated, and note that the new look needs iOS 26 or later.</p><p> </p><p>Computer use (beta) for Team and Enterprise plans</p><p>Computer use lets Claude see a user&#x27;s screen and work in the desktop apps they allow. It works in the new Claude experience in Claude Desktop, and from Claude on the web and Claude Mobile where Computer access is on. It&#x27;s now available in beta on Team and Enterprise plans, and is rolling out to organizations gradually. For more information, see <a href="https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans">Set up computer use for Team and Enterprise plans</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>A refreshed look for Claude Mobile</p><p>A refreshed look for Claude Mobile is rolling out gradually, starting with Claude for iOS. Your chats, projects, and plan stay the same. There&#x27;s nothing to turn on. Keep your app updated, and note that the new look needs iOS 26 or later.</p><p> </p><p>Computer use (beta) for Team and Enterprise plans</p><p>Computer use lets Claude see a user&#x27;s screen and work in the desktop apps they allow. It works in the new Claude experience in Claude Desktop, and from Claude on the web and Claude Mobile where Computer access is on. It&#x27;s now available in beta on Team and Enterprise plans, and is rolling out to organizations gradually. For more information, see <a href="https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans">Set up computer use for Team and Enterprise plans</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — November 17, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_e2e22537c4</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Choose a release channel in Claude Desktop</p><p>You can now use a release channel to set which version of Claude Desktop you get when the app updates. Stable stays the default and gets new versions less often, after more testing. Latest gets a new version about once a day, so fixes and new features reach you sooner. For more information, see <a href="https://support.claude.com/en/articles/10065433-install-claude-desktop#h_ac219b3bde">Choose a release channel</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Choose a release channel in Claude Desktop</p><p>You can now use a release channel to set which version of Claude Desktop you get when the app updates. Stable stays the default and gets new versions less often, after more testing. Latest gets a new version about once a day, so fixes and new features reach you sooner. For more information, see <a href="https://support.claude.com/en/articles/10065433-install-claude-desktop#h_ac219b3bde">Choose a release channel</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — November 12, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_2d03630102</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Add Claude to your meetings</p><p>Claude Meetings is rolling out in beta on Team and Enterprise plans in Claude and Claude Desktop. You can add Claude to a Google Meet call as a visible participant that takes notes, answers questions, and builds artifacts, such as docs, whiteboards, and slides, during the call. For more information, see <a href="https://support.claude.com/en/articles/18325154-use-claude-meetings">Use Claude Meetings</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Add Claude to your meetings</p><p>Claude Meetings is rolling out in beta on Team and Enterprise plans in Claude and Claude Desktop. You can add Claude to a Google Meet call as a visible participant that takes notes, answers questions, and builds artifacts, such as docs, whiteboards, and slides, during the call. For more information, see <a href="https://support.claude.com/en/articles/18325154-use-claude-meetings">Use Claude Meetings</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — November 6, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_8cd3ee82ce</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Track spend by cost code with project tags (beta)</p><p>Eligible Enterprise organizations can now tag projects with the codes they already use, like a charge code or client-matter number, and see most spend in those projects by tag. This feature is available in beta. For more information, see <a href="https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags">Track spend by cost code with project tags</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Track spend by cost code with project tags (beta)</p><p>Eligible Enterprise organizations can now tag projects with the codes they already use, like a charge code or client-matter number, and see most spend in those projects by tag. This feature is available in beta. For more information, see <a href="https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags">Track spend by cost code with project tags</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — November 5, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_1c75a86390</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-11-05</guid>
-      <pubDate>Thu, 05 Nov 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>New security and admin controls for Enterprise plans</p><p>Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls, several in beta. For more information, see our blog post: <a href="https://claude.com/resources/articles/claude-enterprise-security-updates">More visibility and control over Claude Enterprise for security teams</a>.</p><p> </p><p>Personal Finance in Claude</p><p>We’re rolling out Personal Finance, a beta that lets you link your bank, credit card, loan, and investment accounts to Claude, so you can see your balances and spending on one page and ask Claude questions about your own money. It&#x27;s available on Pro, Max, and Ultra plans, and is available in the US only. For more information, see our blog post: <a href="https://claude.com/resources/articles/introducing-personal-finance-in-claude">Introducing Personal Finance in Claude</a>.</p><p> </p><h2>October 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>New security and admin controls for Enterprise plans</p><p>Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls, several in beta. For more information, see our blog post: <a href="https://claude.com/resources/articles/claude-enterprise-security-updates">More visibility and control over Claude Enterprise for security teams</a>.</p><p> </p><p>Personal Finance in Claude</p><p>We’re rolling out Personal Finance, a beta that lets you link your bank, credit card, loan, and investment accounts to Claude, so you can see your balances and spending on one page and ask Claude questions about your own money. It&#x27;s available on Pro, Max, and Ultra plans, and is available in the US only. For more information, see our blog post: <a href="https://claude.com/resources/articles/introducing-personal-finance-in-claude">Introducing Personal Finance in Claude</a>.</p><p> </p><h2>October 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — October 21, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_fdbb85f303</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-10-21</guid>
-      <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Duet research preview for Pro and Max plans</p><p>We just opened a research preview for users on Pro and Max plans: Claude Duet, a new app where Claude works as a proactive agent. For more information, see our blog post: <a href="https://claude.com/resources/articles/claude-duet">Introducing Claude Duet</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Duet research preview for Pro and Max plans</p><p>We just opened a research preview for users on Pro and Max plans: Claude Duet, a new app where Claude works as a proactive agent. For more information, see our blog post: <a href="https://claude.com/resources/articles/claude-duet">Introducing Claude Duet</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — October 7, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_90213b2c7a</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-10-07</guid>
-      <pubDate>Wed, 07 Oct 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Haiku 5.5 launch</p><p>We just launched Claude Haiku 5.5, the cheapest, fastest, and most capable small model we’ve released, designed for high-volume, cost-sensitive tasks. For more information, see our blog post: <a href="https://www.anthropic.com/claude-haiku-5-5">Claude Haiku 5.5</a>.</p><p> </p><p>Monthly API credits for Max and Team plans</p><p>Max and Team plans now include monthly API credits for running your own apps and agents on the Claude Platform. They roll out over a few days. Claim them by linking a Claude Console organization in Settings &gt; Billing (Max) or Organization settings &gt; Billing (Team). Learn more about <a href="https://support.claude.com/en/articles/17154008">monthly API credits for Max and Team plans</a>.</p><p> </p><h2>September 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Claude Haiku 5.5 launch</p><p>We just launched Claude Haiku 5.5, the cheapest, fastest, and most capable small model we’ve released, designed for high-volume, cost-sensitive tasks. For more information, see our blog post: <a href="https://www.anthropic.com/claude-haiku-5-5">Claude Haiku 5.5</a>.</p><p> </p><p>Monthly API credits for Max and Team plans</p><p>Max and Team plans now include monthly API credits for running your own apps and agents on the Claude Platform. They roll out over a few days. Claim them by linking a Claude Console organization in Settings &gt; Billing (Max) or Organization settings &gt; Billing (Team). Learn more about <a href="https://support.claude.com/en/articles/17154008">monthly API credits for Max and Team plans</a>.</p><p> </p><h2>September 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 28, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_2ca93eb100</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-09-28</guid>
-      <pubDate>Mon, 28 Sep 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Sonnet 5.5 launch</p><p>We just launched Claude Sonnet 5.5, the second model in our Claude 5.5 family. Sonnet 5.5 is a faster, lower-cost complement to Claude Opus 5.5. For more information, see our blog post: <a href="https://www.anthropic.com/claude-sonnet-5-5">Introducing Claude Sonnet 5.5</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Sonnet 5.5 launch</p><p>We just launched Claude Sonnet 5.5, the second model in our Claude 5.5 family. Sonnet 5.5 is a faster, lower-cost complement to Claude Opus 5.5. For more information, see our blog post: <a href="https://www.anthropic.com/claude-sonnet-5-5">Introducing Claude Sonnet 5.5</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 25, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_83e7e1a987</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-09-25</guid>
-      <pubDate>Fri, 25 Sep 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Build plugins for Claude</p><p>You can now submit plugins to the Claude directory through a new developer portal, track them through review, and see usage analytics once they’re live. For more information, see our blog post: <a href="https://claude.com/blog/build-plugins-for-claude">Build plugins for Claude</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Build plugins for Claude</p><p>You can now submit plugins to the Claude directory through a new developer portal, track them through review, and see usage analytics once they’re live. For more information, see our blog post: <a href="https://claude.com/blog/build-plugins-for-claude">Build plugins for Claude</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 22, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_1ff986cf68</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-09-22</guid>
-      <pubDate>Tue, 22 Sep 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Opus 5.5 launch</p><p>We just launched Claude Opus 5.5, the first model in our new Claude 5.5 family. It performs at the level of Claude Fable 5.1 on most work and costs 40% less to run than Opus 5. For more information, see our blog post: <a href="https://www.anthropic.com/claude-opus-5-5">Introducing Claude Opus 5.5</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Opus 5.5 launch</p><p>We just launched Claude Opus 5.5, the first model in our new Claude 5.5 family. It performs at the level of Claude Fable 5.1 on most work and costs 40% less to run than Opus 5. For more information, see our blog post: <a href="https://www.anthropic.com/claude-opus-5-5">Introducing Claude Opus 5.5</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 16, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_92ef318884</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-09-16</guid>
-      <pubDate>Wed, 16 Sep 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Cowork comes to every conversation</p><p>We&#x27;re rolling out a new Claude experience that makes everything Claude Cowork does available from any conversation. Ask a quick question or hand Claude a bigger task, like a report, spreadsheet, or presentation, without choosing a mode first. Your chats, Cowork tasks, projects, connectors, and skills carry over. The new experience is rolling out gradually to Pro and Max plans on web, desktop, and mobile. Learn more in <a href="https://support.claude.com/en/articles/16761823">Claude Cowork and chat are one Claude</a>.</p><p> </p><p>Create designs, decks, and docs in any conversation</p><p>You can now ask for a design, deck, or document in any conversation with Claude, including in Claude Code and the Artifacts tab, and edit it with Claude or directly as you work. Claude Design works inside your conversations with all of its features, including on-canvas editing and importing your design system. Claude Slides gives presentations their own starting point, and Claude Docs is a new way to write living documents with Claude and your team. Artifacts, including Claude Design, Claude Slides, and Claude Docs, are available on every plan, including Free. On Enterprise plans, Claude Design, Claude Slides, and Claude Docs are in beta. Learn more in <a href="https://support.claude.com/en/articles/17153992">What are artifacts and how do I use them?</a> and <a href="https://support.claude.com/en/articles/16923645">Get started with Claude Docs</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Cowork comes to every conversation</p><p>We&#x27;re rolling out a new Claude experience that makes everything Claude Cowork does available from any conversation. Ask a quick question or hand Claude a bigger task, like a report, spreadsheet, or presentation, without choosing a mode first. Your chats, Cowork tasks, projects, connectors, and skills carry over. The new experience is rolling out gradually to Pro and Max plans on web, desktop, and mobile. Learn more in <a href="https://support.claude.com/en/articles/16761823">Claude Cowork and chat are one Claude</a>.</p><p> </p><p>Create designs, decks, and docs in any conversation</p><p>You can now ask for a design, deck, or document in any conversation with Claude, including in Claude Code and the Artifacts tab, and edit it with Claude or directly as you work. Claude Design works inside your conversations with all of its features, including on-canvas editing and importing your design system. Claude Slides gives presentations their own starting point, and Claude Docs is a new way to write living documents with Claude and your team. Artifacts, including Claude Design, Claude Slides, and Claude Docs, are available on every plan, including Free. On Enterprise plans, Claude Design, Claude Slides, and Claude Docs are in beta. Learn more in <a href="https://support.claude.com/en/articles/17153992">What are artifacts and how do I use them?</a> and <a href="https://support.claude.com/en/articles/16923645">Get started with Claude Docs</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 15, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_ac849f55be</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-09-15</guid>
-      <pubDate>Tue, 15 Sep 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Launching Salesforce in Claude (beta)</p><p>We&#x27;ve launched Salesforce in Claude, a plugin that brings a seller’s accounts, opportunities, and pipeline into Claude with 37 pre-built sales skills. Prep a call, review a deal, create a pipeline dashboard, and send your forecast all from Claude. It’s now available in beta on all paid plans for organizations Salesforce approves through its beta sign-up. For more information, see our blog post: <a href="https://claude.com/blog/salesforce-in-claude">Bringing Salesforce into Claude</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Launching Salesforce in Claude (beta)</p><p>We&#x27;ve launched Salesforce in Claude, a plugin that brings a seller’s accounts, opportunities, and pipeline into Claude with 37 pre-built sales skills. Prep a call, review a deal, create a pipeline dashboard, and send your forecast all from Claude. It’s now available in beta on all paid plans for organizations Salesforce approves through its beta sign-up. For more information, see our blog post: <a href="https://claude.com/blog/salesforce-in-claude">Bringing Salesforce into Claude</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 10, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_431d85b345</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-09-10</guid>
-      <pubDate>Thu, 10 Sep 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Smart reports (beta)</p><p>We’ve launched smart reports, which analyze how a team uses Claude and report on the work getting done, what it costs, where sessions run into friction, and which repeated patterns are worth packaging as shared skills. Smart reports are available in beta on Claude Enterprise plans. Learn more in <a href="https://support.claude.com/en/articles/16893491-get-started-with-smart-reports">Get started with smart reports</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Smart reports (beta)</p><p>We’ve launched smart reports, which analyze how a team uses Claude and report on the work getting done, what it costs, where sessions run into friction, and which repeated patterns are worth packaging as shared skills. Smart reports are available in beta on Claude Enterprise plans. Learn more in <a href="https://support.claude.com/en/articles/16893491-get-started-with-smart-reports">Get started with smart reports</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 1, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_5988563685</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-09-01</guid>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Fable 5.1 and Claude Mythos 5.1 launch</p><p>We just launched Claude Fable 5.1 and Claude Mythos 5.1, the world’s most advanced models for coding and knowledge work. For more information, see our blog post: <a href="https://www.anthropic.com/claude-fable-and-mythos-5-1">Claude Fable 5.1 and Mythos 5.1</a>.</p><p> </p><h2>August 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Claude Fable 5.1 and Claude Mythos 5.1 launch</p><p>We just launched Claude Fable 5.1 and Claude Mythos 5.1, the world’s most advanced models for coding and knowledge work. For more information, see our blog post: <a href="https://www.anthropic.com/claude-fable-and-mythos-5-1">Claude Fable 5.1 and Mythos 5.1</a>.</p><p> </p><h2>August 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 25, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_ecececdc99</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Memory in Claude Cowork, editable topics, and a sensitive topics setting</p><p>Memory now works across chat and Cowork in the cloud. Everything Claude remembers is listed under Topics in <a href="https://claude.ai/settings/memory">Settings &gt; Memory</a>, where you can edit or delete any item. Topics such as health or beliefs stay out of memory unless you turn on Include sensitive topics in memory. See <a href="https://support.claude.com/en/articles/11817273">Use Claude&#x27;s chat search and memory to build on previous context</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Memory in Claude Cowork, editable topics, and a sensitive topics setting</p><p>Memory now works across chat and Cowork in the cloud. Everything Claude remembers is listed under Topics in <a href="https://claude.ai/settings/memory">Settings &gt; Memory</a>, where you can edit or delete any item. Topics such as health or beliefs stay out of memory unless you turn on Include sensitive topics in memory. See <a href="https://support.claude.com/en/articles/11817273">Use Claude&#x27;s chat search and memory to build on previous context</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 6, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_bab3152c35</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-08-06</guid>
-      <pubDate>Thu, 06 Aug 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Skill and plugin security scanning (beta)</p><p>Enterprise plans can now turn on skill and plugin security scanning to automatically check third-party skills and plugins for malicious content when someone uploads or edits them. For more information, see <a href="https://support.claude.com/en/articles/15927065">Get started with skill and plugin scanning</a>.</p><p> </p><p> </p><h2>July 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Skill and plugin security scanning (beta)</p><p>Enterprise plans can now turn on skill and plugin security scanning to automatically check third-party skills and plugins for malicious content when someone uploads or edits them. For more information, see <a href="https://support.claude.com/en/articles/15927065">Get started with skill and plugin scanning</a>.</p><p> </p><p> </p><h2>July 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — July 24, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_16265f52ec</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-07-24</guid>
-      <pubDate>Fri, 24 Jul 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Opus 5 launch</p><p>We launched Claude Opus 5, a thoughtful and proactive model that comes close to the frontier intelligence of Claude Fable 5 at half the price. For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-opus-5">Claude Opus 5</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Opus 5 launch</p><p>We launched Claude Opus 5, a thoughtful and proactive model that comes close to the frontier intelligence of Claude Fable 5 at half the price. For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-opus-5">Claude Opus 5</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — July 14, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_a90c8544e7</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-07-14</guid>
-      <pubDate>Tue, 14 Jul 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>HIPAA configuration for your Claude organizations is now self-serve</p><p>You can now manage HIPAA readiness for your Claude organizations yourself. This applies to both Claude Enterprise and the Claude Platform (API). In each product, an eligible admin can review the Business Associate Agreement (BAA), download the implementation guide, and enable the HIPAA configuration in a single flow. For more information, refer to <a href="https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans">HIPAA-ready Enterprise plans</a> and <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#hipaa-readiness">HIPAA readiness for Claude API</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>HIPAA configuration for your Claude organizations is now self-serve</p><p>You can now manage HIPAA readiness for your Claude organizations yourself. This applies to both Claude Enterprise and the Claude Platform (API). In each product, an eligible admin can review the Business Associate Agreement (BAA), download the implementation guide, and enable the HIPAA configuration in a single flow. For more information, refer to <a href="https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans">HIPAA-ready Enterprise plans</a> and <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#hipaa-readiness">HIPAA readiness for Claude API</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — July 10, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_85f9018be8</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-07-10</guid>
-      <pubDate>Fri, 10 Jul 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Updated memory for Claude</p><p>Memory on Claude now works as a set of individual, categorized entries that Claude reads and updates during your conversations, replacing the previous daily memory summary. See <a href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context">Use Claude’s chat search and memory to build on previous context</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Updated memory for Claude</p><p>Memory on Claude now works as a set of individual, categorized entries that Claude reads and updates during your conversations, replacing the previous daily memory summary. See <a href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context">Use Claude’s chat search and memory to build on previous context</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — July 9, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_881cb4b0e7</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-07-09</guid>
-      <pubDate>Thu, 09 Jul 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>A new way to reflect with Claude</p><p>Your monthly recap is a new feature at Settings &gt; Reflect that shows you the topics you spent time on, your most active day and peak hour, and observations about how you work with Claude. It&#x27;s in beta on Free, Pro, and Max plans on the web and Claude Desktop, and requires memory to be on. Alongside it, Settings &gt; Time and focus lets you set optional break reminders and quiet hours. For more information, refer to <a href="https://support.claude.com/en/articles/15672559">See your monthly recap</a> and <a href="https://support.claude.com/en/articles/15672868">Set break reminders and quiet hours</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>A new way to reflect with Claude</p><p>Your monthly recap is a new feature at Settings &gt; Reflect that shows you the topics you spent time on, your most active day and peak hour, and observations about how you work with Claude. It&#x27;s in beta on Free, Pro, and Max plans on the web and Claude Desktop, and requires memory to be on. Alongside it, Settings &gt; Time and focus lets you set optional break reminders and quiet hours. For more information, refer to <a href="https://support.claude.com/en/articles/15672559">See your monthly recap</a> and <a href="https://support.claude.com/en/articles/15672868">Set break reminders and quiet hours</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — July 7, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_06f5924d74</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-07-07</guid>
-      <pubDate>Tue, 07 Jul 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Cowork on web and mobile</p><p>Claude Cowork is now available on web and mobile in addition to desktop. We are rolling this capability out over the next several weeks starting with the Max plan, with more plans to follow. Cowork runs your sessions remotely (in beta), so your sessions and files are saved to your Claude account and go where you go, on any device. Work continues when you close your laptop, and scheduled tasks run with no device online. Chat and Cowork also share one home now, with one place for your projects and artifacts across both. For more information, see <a href="https://support.claude.com/en/articles/15520349">Use Claude Cowork on web, desktop, and mobile</a>.</p><p> </p><p>Write tools for the Microsoft 365 connector</p><p>The Microsoft 365 connector now goes beyond search. With write tools enabled, Claude can draft, send, and organize email, manage calendar events, update mailbox settings, and create and update files in OneDrive and SharePoint. Read and search tools work as before, and Teams remains read-only. Before members can use write tools, a Microsoft Entra administrator needs to consent to the updated permission set and an admin needs to enable them for the organization. For more information, see <a href="https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector#h_a51d877afd">Set up the Microsoft 365 connector</a> and <a href="https://support.claude.com/en/articles/15183774">Connect to Microsoft 365</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Cowork on web and mobile</p><p>Claude Cowork is now available on web and mobile in addition to desktop. We are rolling this capability out over the next several weeks starting with the Max plan, with more plans to follow. Cowork runs your sessions remotely (in beta), so your sessions and files are saved to your Claude account and go where you go, on any device. Work continues when you close your laptop, and scheduled tasks run with no device online. Chat and Cowork also share one home now, with one place for your projects and artifacts across both. For more information, see <a href="https://support.claude.com/en/articles/15520349">Use Claude Cowork on web, desktop, and mobile</a>.</p><p> </p><p>Write tools for the Microsoft 365 connector</p><p>The Microsoft 365 connector now goes beyond search. With write tools enabled, Claude can draft, send, and organize email, manage calendar events, update mailbox settings, and create and update files in OneDrive and SharePoint. Read and search tools work as before, and Teams remains read-only. Before members can use write tools, a Microsoft Entra administrator needs to consent to the updated permission set and an admin needs to enable them for the organization. For more information, see <a href="https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector#h_a51d877afd">Set up the Microsoft 365 connector</a> and <a href="https://support.claude.com/en/articles/15183774">Connect to Microsoft 365</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — July 1, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_d6479e5e3e</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-07-01</guid>
-      <pubDate>Wed, 01 Jul 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Access to Claude Fable 5 and Claude Mythos 5 restored<br>We are restoring access to Claude Fable 5 and Claude Mythos 5. See <a href="https://www.anthropic.com/news/redeploying-fable-5">our statement</a> for more information.</p><p> </p><p>Model entitlements for Enterprise plans (beta)</p><p>Admins on Enterprise plans can now control what models their users have access to, and what effort level settings they can use. For more information, see <a href="https://support.claude.com/en/articles/15694740">Manage model access for your organization</a>.</p><p> </p><p> </p><h2>June 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Access to Claude Fable 5 and Claude Mythos 5 restored<br>We are restoring access to Claude Fable 5 and Claude Mythos 5. See <a href="https://www.anthropic.com/news/redeploying-fable-5">our statement</a> for more information.</p><p> </p><p>Model entitlements for Enterprise plans (beta)</p><p>Admins on Enterprise plans can now control what models their users have access to, and what effort level settings they can use. For more information, see <a href="https://support.claude.com/en/articles/15694740">Manage model access for your organization</a>.</p><p> </p><p> </p><h2>June 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — June 30, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_20613bbcea</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-06-30</guid>
-      <pubDate>Tue, 30 Jun 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Sonnet 5 launch</p><p>We launched Claude Sonnet 5, our most agentic Sonnet model yet, with substantial improvements over Sonnet 4.6 in reasoning, tool use, coding, and knowledge work. For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-sonnet-5">Introducing Claude Sonnet 5</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Sonnet 5 launch</p><p>We launched Claude Sonnet 5, our most agentic Sonnet model yet, with substantial improvements over Sonnet 4.6 in reasoning, tool use, coding, and knowledge work. For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-sonnet-5">Introducing Claude Sonnet 5</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — June 25, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_d99d99e61a</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-06-25</guid>
-      <pubDate>Thu, 25 Jun 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Enable Trusted Devices for Remote Control</p><p>Admins for Team and Enterprise plans can now require members to verify their device before viewing or steering local Claude Code sessions remotely. For more information, see <a href="https://code.claude.com/docs/en/remote-control#trusted-devices">Trusted Devices</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Enable Trusted Devices for Remote Control</p><p>Admins for Team and Enterprise plans can now require members to verify their device before viewing or steering local Claude Code sessions remotely. For more information, see <a href="https://code.claude.com/docs/en/remote-control#trusted-devices">Trusted Devices</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — June 23, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_f8b9fefd18</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-06-23</guid>
-      <pubDate>Tue, 23 Jun 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Delegate work to Claude in Slack with Claude Tag </p><p>Team and Enterprise plans can now tag Claude directly in Slack conversations and delegate tasks to it while they focus on other work. For more information, see our blog post: <a href="https://www.anthropic.com/news/introducing-claude-tag">Introducing Claude Tag</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Delegate work to Claude in Slack with Claude Tag </p><p>Team and Enterprise plans can now tag Claude directly in Slack conversations and delegate tasks to it while they focus on other work. For more information, see our blog post: <a href="https://www.anthropic.com/news/introducing-claude-tag">Introducing Claude Tag</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — June 12, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_2d50c3698b</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Access to Claude Fable 5 and Claude Mythos 5 suspended</p><p>We&#x27;ve suspended access to Claude Fable 5 and Claude Mythos 5. We aim to return access as quickly as we can. See <a href="https://anthropic.com/news/fable-mythos-access">our statement</a> for more information.</p><p> </p><p>Edit Claude’s drafts in place</p><p>When Claude writes a draft in chat or Claude Cowork (a report, a plan, a brief), it opens right beside your chat. Highlight the part you want changed, type the change, and Claude makes the edit right where you marked it. No switching apps, no re-describing paragraphs in chat. For more information, see <a href="https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them#h_9cbf05e668">Work with artifacts</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Access to Claude Fable 5 and Claude Mythos 5 suspended</p><p>We&#x27;ve suspended access to Claude Fable 5 and Claude Mythos 5. We aim to return access as quickly as we can. See <a href="https://anthropic.com/news/fable-mythos-access">our statement</a> for more information.</p><p> </p><p>Edit Claude’s drafts in place</p><p>When Claude writes a draft in chat or Claude Cowork (a report, a plan, a brief), it opens right beside your chat. Highlight the part you want changed, type the change, and Claude makes the edit right where you marked it. No switching apps, no re-describing paragraphs in chat. For more information, see <a href="https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them#h_9cbf05e668">Work with artifacts</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — June 9, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_1ffae8aad0</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-06-09</guid>
-      <pubDate>Tue, 09 Jun 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Fable 5 launch</p><p>We launched Claude Fable 5, a Mythos-class model that we’ve made safe for general use. For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-fable-5-mythos-5">Claude Fable 5 and Claude Mythos 5</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Fable 5 launch</p><p>We launched Claude Fable 5, a Mythos-class model that we’ve made safe for general use. For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-fable-5-mythos-5">Claude Fable 5 and Claude Mythos 5</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — June 2, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_f49ce4f650</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-06-02</guid>
-      <pubDate>Tue, 02 Jun 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Enterprise plans can manage admin permissions with custom roles</p><p>We extended the existing custom roles framework by adding admin permissions. Admin permissions give members access to specific administrative areas, like billing or privacy, without the need to make them Owners. For more information, see <a href="https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans#h_fde60b08bd">Manage custom roles on Enterprise plans</a>.</p><p> </p><p> </p><h2>May 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Enterprise plans can manage admin permissions with custom roles</p><p>We extended the existing custom roles framework by adding admin permissions. Admin permissions give members access to specific administrative areas, like billing or privacy, without the need to make them Owners. For more information, see <a href="https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans#h_fde60b08bd">Manage custom roles on Enterprise plans</a>.</p><p> </p><p> </p><h2>May 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — May 28, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_a467350ea5</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-05-28</guid>
-      <pubDate>Thu, 28 May 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Opus 4.8 launch</p><p>We’ve upgraded Claude Opus to a new version. Claude Opus 4.8 shows improvements over Opus 4.7 in coding, agentic skills, reasoning, and practical knowledge work tasks.  For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-opus-4-8">Introducing Claude Opus 4.8</a>.</p><p> </p><p>Enterprise plans can manage connector access with custom roles</p><p>We added connector permissions to extend the existing custom roles framework and allow administrators to control which connectors, and which individual tools on those connectors, are available to each custom role. For more information, see <a href="https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans#h_979e558d00">Manage custom roles on Enterprise plans</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Opus 4.8 launch</p><p>We’ve upgraded Claude Opus to a new version. Claude Opus 4.8 shows improvements over Opus 4.7 in coding, agentic skills, reasoning, and practical knowledge work tasks.  For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-opus-4-8">Introducing Claude Opus 4.8</a>.</p><p> </p><p>Enterprise plans can manage connector access with custom roles</p><p>We added connector permissions to extend the existing custom roles framework and allow administrators to control which connectors, and which individual tools on those connectors, are available to each custom role. For more information, see <a href="https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans#h_979e558d00">Manage custom roles on Enterprise plans</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — May 21, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_1dae2a0c65</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-05-21</guid>
-      <pubDate>Thu, 21 May 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude now works with more security and compliance tools</p><p>We introduced Claude Compliance API integrations with notable security and compliance tools. Now IT and security teams can govern Claude across our platform and suite of products, the same way they govern other applications in their stack. Learn how to <a href="https://support.claude.com/en/articles/15167101-get-started-with-claude-compliance-api-integrations">get started with Claude Compliance API integrations</a>. </p><p> </p><p> </p><h2>April 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Claude now works with more security and compliance tools</p><p>We introduced Claude Compliance API integrations with notable security and compliance tools. Now IT and security teams can govern Claude across our platform and suite of products, the same way they govern other applications in their stack. Learn how to <a href="https://support.claude.com/en/articles/15167101-get-started-with-claude-compliance-api-integrations">get started with Claude Compliance API integrations</a>. </p><p> </p><p> </p><h2>April 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — April 17, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_63ecf85ba7</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-04-17</guid>
-      <pubDate>Fri, 17 Apr 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Design by Anthropic Labs</p><p>With Opus 4.7, we also launched Claude Design, a new <a href="https://www.anthropic.com/news/introducing-anthropic-labs">Anthropic Labs</a> product that lets you collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers. For more information, see <a href="https://support.claude.com/en/articles/14604416-get-started-with-claude-design">Get started with Claude Design</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Design by Anthropic Labs</p><p>With Opus 4.7, we also launched Claude Design, a new <a href="https://www.anthropic.com/news/introducing-anthropic-labs">Anthropic Labs</a> product that lets you collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers. For more information, see <a href="https://support.claude.com/en/articles/14604416-get-started-with-claude-design">Get started with Claude Design</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — April 16, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_5415f092c2</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-04-16</guid>
-      <pubDate>Thu, 16 Apr 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Opus 4.7 launch</p><p>Our latest model, Claude Opus 4.7, is now generally available. Opus 4.7 shows improvements in software engineering and complex, long-running coding tasks, as well as better vision, allowing it to see images in higher resolution. For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-opus-4-7">Introducing Claude Opus 4.7</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Opus 4.7 launch</p><p>Our latest model, Claude Opus 4.7, is now generally available. Opus 4.7 shows improvements in software engineering and complex, long-running coding tasks, as well as better vision, allowing it to see images in higher resolution. For more information, see our blog post: <a href="https://www.anthropic.com/news/claude-opus-4-7">Introducing Claude Opus 4.7</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — April 9, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_088bbb47b1</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-04-09</guid>
-      <pubDate>Thu, 09 Apr 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Cowork generally available</p><p>Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities:</p><ul><li><p>Claude Cowork in the Analytics API. For more information, see <a href="https://platform.claude.com/docs/en/manage-claude/analytics-api">Analytics APIs</a>.</p></li><li><p>Usage analytics for Claude Cowork. For more information, see <a href="https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans">View usage analytics for Team and Enterprise plans</a>.</p></li><li><p>Claude Cowork OpenTelemetry support. For more information, see <a href="https://support.claude.com/en/articles/14477985-monitor-cowork-activity-with-opentelemetry">Monitor Claude Cowork activity with OpenTelemetry</a>.</p><p> </p></li></ul><p>Role-based access controls for Enterprise plans</p><p>Admins can now organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use. Turn Claude Cowork on for specific teams, restrict features by department and adjust as adoption grows. Learn more about <a href="https://support.claude.com/en/articles/13930458-set-up-role-based-entitlements-on-enterprise-plans">setting up role-based permissions</a>, <a href="https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans">managing group spend limit</a><a href="https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans">s</a>, and <a href="https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans">managing custom roles</a>.</p><p> </p><p> </p><h2>March 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Claude Cowork generally available</p><p>Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities:</p><ul><li><p>Claude Cowork in the Analytics API. For more information, see <a href="https://platform.claude.com/docs/en/manage-claude/analytics-api">Analytics APIs</a>.</p></li><li><p>Usage analytics for Claude Cowork. For more information, see <a href="https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans">View usage analytics for Team and Enterprise plans</a>.</p></li><li><p>Claude Cowork OpenTelemetry support. For more information, see <a href="https://support.claude.com/en/articles/14477985-monitor-cowork-activity-with-opentelemetry">Monitor Claude Cowork activity with OpenTelemetry</a>.</p><p> </p></li></ul><p>Role-based access controls for Enterprise plans</p><p>Admins can now organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use. Turn Claude Cowork on for specific teams, restrict features by department and adjust as adoption grows. Learn more about <a href="https://support.claude.com/en/articles/13930458-set-up-role-based-entitlements-on-enterprise-plans">setting up role-based permissions</a>, <a href="https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans">managing group spend limit</a><a href="https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans">s</a>, and <a href="https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans">managing custom roles</a>.</p><p> </p><p> </p><h2>March 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — March 25, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_cf2f800398</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-03-25</guid>
-      <pubDate>Wed, 25 Mar 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Interactive apps in Claude for iOS and Android</p><p>The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visually right in your conversation. For more information, see <a href="https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude">Use interactive connectors in Claude</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Interactive apps in Claude for iOS and Android</p><p>The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visually right in your conversation. For more information, see <a href="https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude">Use interactive connectors in Claude</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — March 23, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_f8e4032efd</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-03-23</guid>
-      <pubDate>Mon, 23 Mar 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Computer use research preview in Cowork and Claude Code + Dispatch improvements</p><p>Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required. Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away. For more information, see <a href="https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork">Let Claude use your computer in Cowork</a> or our blog post: <a href="https://claude.com/blog/dispatch-and-computer-use">Put Claude to work on your computer</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Computer use research preview in Cowork and Claude Code + Dispatch improvements</p><p>Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required. Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away. For more information, see <a href="https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork">Let Claude use your computer in Cowork</a> or our blog post: <a href="https://claude.com/blog/dispatch-and-computer-use">Put Claude to work on your computer</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — March 17, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_6dc0f7cd1b</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-03-17</guid>
-      <pubDate>Tue, 17 Mar 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Control Cowork from your phone with a persistent thread (research preview for Pro/Max)</p><p>Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork. We&#x27;re rolling this out to Max plans starting today, and Pro plans over the next two days. For more information, see <a href="https://support.claude.com/en/articles/13947068-assign-tasks-to-claude-from-anywhere-in-cowork">Assign tasks to Claude from anywhere in Cowork</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Control Cowork from your phone with a persistent thread (research preview for Pro/Max)</p><p>Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork. We&#x27;re rolling this out to Max plans starting today, and Pro plans over the next two days. For more information, see <a href="https://support.claude.com/en/articles/13947068-assign-tasks-to-claude-from-anywhere-in-cowork">Assign tasks to Claude from anywhere in Cowork</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — March 12, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_33121cff9d</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-03-12</guid>
-      <pubDate>Thu, 12 Mar 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude creates interactive charts, diagrams and visualizations</p><p>Claude can now create custom charts, diagrams and other visualizations in-line in its responses. For more information, see <a href="https://support.claude.com/en/articles/13979539-custom-visuals-in-chat">Custom visuals in chat</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude creates interactive charts, diagrams and visualizations</p><p>Claude can now create custom charts, diagrams and other visualizations in-line in its responses. For more information, see <a href="https://support.claude.com/en/articles/13979539-custom-visuals-in-chat">Custom visuals in chat</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — March 11, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_e67bacbb67</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-03-11</guid>
-      <pubDate>Wed, 11 Mar 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Work across Excel and PowerPoint</p><p>We’ve improved our Claude for Excel and Claude for PowerPoint add-ins. They can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other. We also added support for skills in the add-ins, and the ability for Amazon Bedrock, Google Cloud’s Vertex AI, or Microsoft Foundry users to connect to them via an LLM gateway. For more information, refer to the following articles:</p><ul><li><p><a href="https://support.claude.com/en/articles/13892150-work-across-apps-with-cowork">Work across Excel and PowerPoint</a></p></li><li><p><a href="https://support.claude.com/en/articles/13945233-use-claude-in-excel-and-powerpoint-with-an-llm-gateway">Use Claude for Excel and PowerPoint with an LLM gateway</a></p></li></ul><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Work across Excel and PowerPoint</p><p>We’ve improved our Claude for Excel and Claude for PowerPoint add-ins. They can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other. We also added support for skills in the add-ins, and the ability for Amazon Bedrock, Google Cloud’s Vertex AI, or Microsoft Foundry users to connect to them via an LLM gateway. For more information, refer to the following articles:</p><ul><li><p><a href="https://support.claude.com/en/articles/13892150-work-across-apps-with-cowork">Work across Excel and PowerPoint</a></p></li><li><p><a href="https://support.claude.com/en/articles/13945233-use-claude-in-excel-and-powerpoint-with-an-llm-gateway">Use Claude for Excel and PowerPoint with an LLM gateway</a></p></li></ul><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — March 2, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_9ec0154553</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-03-02</guid>
-      <pubDate>Mon, 02 Mar 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Memory for free users</p><p>Memory from chat history is now available for all Claude users, including free users. For more information, refer to the following articles:</p><ul><li><p><a href="https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context#h_c1c0b33879">Use Claude’s chat search and memory to build on previous context</a></p></li><li><p><a href="https://support.claude.com/en/articles/12123587-importing-and-exporting-your-memory-from-claude">Import and export your memory from Claude</a></p><p> </p></li></ul><p> </p><h2>February 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Memory for free users</p><p>Memory from chat history is now available for all Claude users, including free users. For more information, refer to the following articles:</p><ul><li><p><a href="https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context#h_c1c0b33879">Use Claude’s chat search and memory to build on previous context</a></p></li><li><p><a href="https://support.claude.com/en/articles/12123587-importing-and-exporting-your-memory-from-claude">Import and export your memory from Claude</a></p><p> </p></li></ul><p> </p><h2>February 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — February 25, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_964c1d788c</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-02-25</guid>
-      <pubDate>Wed, 25 Feb 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Scheduled tasks in Cowork</p><p>We introduced the ability to create and schedule both recurring and on-demand tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place. For more information, see <a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork">Schedule recurring tasks in Cowork</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Scheduled tasks in Cowork</p><p>We introduced the ability to create and schedule both recurring and on-demand tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place. For more information, see <a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork">Schedule recurring tasks in Cowork</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — February 24, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_7d608ca8a1</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-02-24</guid>
-      <pubDate>Tue, 24 Feb 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Cowork plugins and admin controls</p><p>We launched a new plugin marketplace and admin controls for Team and Enterprise plans. For more information, refer to these articles:</p><ul><li><p><a href="https://support.claude.com/en/articles/13837433-manage-cowork-plugins-for-your-organization">Manage Cowork plugins for your organization</a></p></li><li><p><a href="https://support.claude.com/en/articles/13837433-manage-cowork-plugins-for-your-organization">Use plugins in Cowork</a></p></li></ul><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Cowork plugins and admin controls</p><p>We launched a new plugin marketplace and admin controls for Team and Enterprise plans. For more information, refer to these articles:</p><ul><li><p><a href="https://support.claude.com/en/articles/13837433-manage-cowork-plugins-for-your-organization">Manage Cowork plugins for your organization</a></p></li><li><p><a href="https://support.claude.com/en/articles/13837433-manage-cowork-plugins-for-your-organization">Use plugins in Cowork</a></p></li></ul><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — February 17, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_dc20f106c8</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-02-17</guid>
-      <pubDate>Tue, 17 Feb 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Sonnet 4.6 launch</p><p>We launched our most capable Sonnet model yet, with a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design. Sonnet 4.6 also features a 1M token context window in beta. Read our blog post for more information: <a href="https://www.anthropic.com/news/claude-sonnet-4-6">Introducing Claude Sonnet 4.6</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Sonnet 4.6 launch</p><p>We launched our most capable Sonnet model yet, with a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design. Sonnet 4.6 also features a 1M token context window in beta. Read our blog post for more information: <a href="https://www.anthropic.com/news/claude-sonnet-4-6">Introducing Claude Sonnet 4.6</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — February 13, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_5837ae80ba</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-02-13</guid>
-      <pubDate>Fri, 13 Feb 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Analytics API for Enterprise plans</p><p>The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization. Data is aggregated per organization, per day, and each endpoint returns a snapshot for a single date that you specify. For more information, see <a href="https://platform.claude.com/docs/en/manage-claude/analytics-api">Analytics APIs</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Analytics API for Enterprise plans</p><p>The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization. Data is aggregated per organization, per day, and each endpoint returns a snapshot for a single date that you specify. For more information, see <a href="https://platform.claude.com/docs/en/manage-claude/analytics-api">Analytics APIs</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — February 12, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_53b5a11518</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-02-12</guid>
-      <pubDate>Thu, 12 Feb 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Self-serve Enterprise plans</p><p>Previously, Enterprise plans were only available to customers working with our Sales team. Now, any organization can purchase an Enterprise plan directly on our website with no Sales conversation required. Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork. For more information, refer to <a href="https://claude.com/blog/self-serve-enterprise">our blog post</a> or <a href="https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan">What is the Enterprise plan?</a></p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Self-serve Enterprise plans</p><p>Previously, Enterprise plans were only available to customers working with our Sales team. Now, any organization can purchase an Enterprise plan directly on our website with no Sales conversation required. Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork. For more information, refer to <a href="https://claude.com/blog/self-serve-enterprise">our blog post</a> or <a href="https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan">What is the Enterprise plan?</a></p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — February 5, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_1376eb5946</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-02-05</guid>
-      <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Opus 4.6 launch</p><p>We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: <a href="https://anthropic.com/news/claude-opus-4-6">Introducing Claude Opus 4.6</a>.</p><p> </p><p>Introducing Claude for PowerPoint</p><p>Claude is now available as an add-in for PowerPoint. Read more here: <a href="https://support.claude.com/en/articles/13521390-using-claude-in-powerpoint">Use Claude for PowerPoint</a>.</p><p> </p><p>Claude for Excel improvements</p><p>We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: <a href="https://support.claude.com/en/articles/12650343-using-claude-in-excel">Using Claude for Excel</a>.</p><p> </p><p> </p><h2>January 2026</h2>]]></description>
-      <content:encoded><![CDATA[<p>Claude Opus 4.6 launch</p><p>We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: <a href="https://anthropic.com/news/claude-opus-4-6">Introducing Claude Opus 4.6</a>.</p><p> </p><p>Introducing Claude for PowerPoint</p><p>Claude is now available as an add-in for PowerPoint. Read more here: <a href="https://support.claude.com/en/articles/13521390-using-claude-in-powerpoint">Use Claude for PowerPoint</a>.</p><p> </p><p>Claude for Excel improvements</p><p>We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: <a href="https://support.claude.com/en/articles/12650343-using-claude-in-excel">Using Claude for Excel</a>.</p><p> </p><p> </p><h2>January 2026</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — January 16, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_f2dfe03b6d</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-01-16</guid>
-      <pubDate>Fri, 16 Jan 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Cowork research preview expanded to Pro plans</p><p>Cowork is now available to Pro plan users on Claude Desktop (macOS only).</p><p> </p><p>Claude Code access added to Team plan Standard seats</p><p>We’re now including Claude Code access with every Team plan standard seat. Refer to this article for more information: <a href="https://support.claude.com/en/articles/12004354-purchasing-and-managing-seats-on-team-plans">Purchasing and managing seats on Team plans</a>.</p><p> </p><p>Opus 4 and 4.1 deprecated from Claude and Claude Code</p><p>We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: <a href="https://support.claude.com/en/articles/12738598-adapting-to-new-model-personas-after-deprecations">Adapting to new model personas after deprecations</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Cowork research preview expanded to Pro plans</p><p>Cowork is now available to Pro plan users on Claude Desktop (macOS only).</p><p> </p><p>Claude Code access added to Team plan Standard seats</p><p>We’re now including Claude Code access with every Team plan standard seat. Refer to this article for more information: <a href="https://support.claude.com/en/articles/12004354-purchasing-and-managing-seats-on-team-plans">Purchasing and managing seats on Team plans</a>.</p><p> </p><p>Opus 4 and 4.1 deprecated from Claude and Claude Code</p><p>We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: <a href="https://support.claude.com/en/articles/12738598-adapting-to-new-model-personas-after-deprecations">Adapting to new model personas after deprecations</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — January 12, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_8ada72e390</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2026-01-12</guid>
-      <pubDate>Mon, 12 Jan 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Cowork research preview on Claude Desktop (macOS only) for Max plans</p><p>Cowork brings Claude Code&#x27;s agentic capabilities to the Claude desktop app for knowledge work beyond coding. It runs locally on your computer in an isolated VM, enabling direct access to local files and MCP integrations.</p><p> </p><p>Refer to this article to learn more: <a href="https://support.claude.com/en/articles/13345190-getting-started-with-cowork">Getting started with Cowork</a>.</p><p> </p><p>Health and fitness data on Claude Mobile</p><p>Claude can now read and analyze your health and fitness data on iOS and Android. Ask Claude about your activity patterns, workout trends, sleep quality, and more—Claude will provide insights and visualizations using native charts.</p><p> </p><p>Health features are available on Pro and Max plans and currently limited to users in the US. On Android, Health Connect and Android 14 or later are required.</p><p> </p><p>See the following articles for more information:</p><ul><li><p><a href="https://support.claude.com/en/articles/11869619-using-claude-with-ios-apps">Using Claude with iOS Apps</a></p></li><li><p><a href="https://support.claude.com/en/articles/11869629-using-claude-with-android-apps">Using Claude with Android Apps</a></p></li></ul><p> </p><p>HIPAA-ready Enterprise plans</p><p>We now offer a HIPAA-ready version of Claude that is available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude.</p><p> </p><p>See <a href="https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans">HIPAA-ready Enterprise plans</a> for more information.</p><p> </p><p> </p><h2>December 2025</h2>]]></description>
-      <content:encoded><![CDATA[<p>Cowork research preview on Claude Desktop (macOS only) for Max plans</p><p>Cowork brings Claude Code&#x27;s agentic capabilities to the Claude desktop app for knowledge work beyond coding. It runs locally on your computer in an isolated VM, enabling direct access to local files and MCP integrations.</p><p> </p><p>Refer to this article to learn more: <a href="https://support.claude.com/en/articles/13345190-getting-started-with-cowork">Getting started with Cowork</a>.</p><p> </p><p>Health and fitness data on Claude Mobile</p><p>Claude can now read and analyze your health and fitness data on iOS and Android. Ask Claude about your activity patterns, workout trends, sleep quality, and more—Claude will provide insights and visualizations using native charts.</p><p> </p><p>Health features are available on Pro and Max plans and currently limited to users in the US. On Android, Health Connect and Android 14 or later are required.</p><p> </p><p>See the following articles for more information:</p><ul><li><p><a href="https://support.claude.com/en/articles/11869619-using-claude-with-ios-apps">Using Claude with iOS Apps</a></p></li><li><p><a href="https://support.claude.com/en/articles/11869629-using-claude-with-android-apps">Using Claude with Android Apps</a></p></li></ul><p> </p><p>HIPAA-ready Enterprise plans</p><p>We now offer a HIPAA-ready version of Claude that is available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude.</p><p> </p><p>See <a href="https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans">HIPAA-ready Enterprise plans</a> for more information.</p><p> </p><p> </p><h2>December 2025</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — December 18, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_7556dc943a</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-12-18</guid>
-      <pubDate>Thu, 18 Dec 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Skills for organizations, partners, and the ecosystem</p><p>In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with <a href="https://support.claude.com/en/articles/13119606-managing-skills-as-an-admin">organization-wide management for Team and Enterprise plans</a>, a <a href="https://claude.com/connectors">directory</a> of partner-built skills, and an open standard (<a href="https://agentskills.io/home">Agent Skills</a>) so skills work across AI platforms.</p><p> </p><p>Claude in Chrome updates</p><p>Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans.</p><ul><li><p>Claude Code integration: Build in your terminal with Claude Code, then test and verify in the browser with the Chrome extension. Claude can read console errors, network requests, and DOM state to help debug issues directly.</p></li><li><p>Control browser actions from Claude Desktop: Start a task in Claude Desktop and let it handle work in the browser without switching windows.</p></li><li><p>Record a workflow: Teach Claude your workflow by recording the steps, and Claude learns to repeat them. Useful for repetitive browser tasks you want to delegate.</p></li><li><p>Console logs: Claude can now read browser console output, helping developers identify and fix errors without switching contexts.</p></li><li><p>Admin controls for Team and Enterprise: Admins can now manage Claude in Chrome at the organization level:</p><ul><li><p>Enable or disable the extension org-wide</p></li><li><p>Configure allowlists and blocklists to control which sites Claude can access</p></li><li><p>Manage Claude in Chrome in Admin settings &gt; Browser extension</p></li></ul></li></ul><p> </p><p> </p><h2>November 2025</h2>]]></description>
-      <content:encoded><![CDATA[<p>Skills for organizations, partners, and the ecosystem</p><p>In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with <a href="https://support.claude.com/en/articles/13119606-managing-skills-as-an-admin">organization-wide management for Team and Enterprise plans</a>, a <a href="https://claude.com/connectors">directory</a> of partner-built skills, and an open standard (<a href="https://agentskills.io/home">Agent Skills</a>) so skills work across AI platforms.</p><p> </p><p>Claude in Chrome updates</p><p>Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans.</p><ul><li><p>Claude Code integration: Build in your terminal with Claude Code, then test and verify in the browser with the Chrome extension. Claude can read console errors, network requests, and DOM state to help debug issues directly.</p></li><li><p>Control browser actions from Claude Desktop: Start a task in Claude Desktop and let it handle work in the browser without switching windows.</p></li><li><p>Record a workflow: Teach Claude your workflow by recording the steps, and Claude learns to repeat them. Useful for repetitive browser tasks you want to delegate.</p></li><li><p>Console logs: Claude can now read browser console output, helping developers identify and fix errors without switching contexts.</p></li><li><p>Admin controls for Team and Enterprise: Admins can now manage Claude in Chrome at the organization level:</p><ul><li><p>Enable or disable the extension org-wide</p></li><li><p>Configure allowlists and blocklists to control which sites Claude can access</p></li><li><p>Manage Claude in Chrome in Admin settings &gt; Browser extension</p></li></ul></li></ul><p> </p><p> </p><h2>November 2025</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — November 24, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_39421a1c59</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-11-24</guid>
-      <pubDate>Mon, 24 Nov 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Opus 4.5 launch</p><p>We released our most powerful frontier model to date. Read our blog post for more information: <a href="https://www.anthropic.com/news/claude-opus-4-5">Introducing Claude Opus 4.5</a>.</p><p> </p><p>Claude for Excel beta release</p><p>Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We&#x27;ve also made overall improvements to performance, speed, context management, and the general user experience. See <a href="https://support.claude.com/en/articles/12650343-claude-in-excel">Use Claude for Excel</a>.</p><p> </p><p>Context window compaction</p><p>We’ve changed our context window functionality to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit. Read more here: <a href="https://support.claude.com/en/articles/11647753-understanding-usage-and-length-limits">Understanding Usage and Length Limits</a>.</p><p> </p><p>Claude in Chrome updates</p><p>Claude in Chrome is now available in beta to all Max plan subscribers. After months of testing, we&#x27;re expanding access with the following updates:</p><ul><li><p>Scheduled tasks: Set recurring browser tasks to run automatically on your schedule. Set it once and Claude handles it from there.</p></li><li><p>Follow a plan: Approve Claude&#x27;s plan, then let it execute the entire workflow independently within those approved boundaries, without asking for permission until it&#x27;s done.</p></li><li><p>Model selection: Choose between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power—switch anytime based on what you need.</p></li></ul><p> </p><p> </p><h2>October 2025</h2>]]></description>
-      <content:encoded><![CDATA[<p>Claude Opus 4.5 launch</p><p>We released our most powerful frontier model to date. Read our blog post for more information: <a href="https://www.anthropic.com/news/claude-opus-4-5">Introducing Claude Opus 4.5</a>.</p><p> </p><p>Claude for Excel beta release</p><p>Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We&#x27;ve also made overall improvements to performance, speed, context management, and the general user experience. See <a href="https://support.claude.com/en/articles/12650343-claude-in-excel">Use Claude for Excel</a>.</p><p> </p><p>Context window compaction</p><p>We’ve changed our context window functionality to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit. Read more here: <a href="https://support.claude.com/en/articles/11647753-understanding-usage-and-length-limits">Understanding Usage and Length Limits</a>.</p><p> </p><p>Claude in Chrome updates</p><p>Claude in Chrome is now available in beta to all Max plan subscribers. After months of testing, we&#x27;re expanding access with the following updates:</p><ul><li><p>Scheduled tasks: Set recurring browser tasks to run automatically on your schedule. Set it once and Claude handles it from there.</p></li><li><p>Follow a plan: Approve Claude&#x27;s plan, then let it execute the entire workflow independently within those approved boundaries, without asking for permission until it&#x27;s done.</p></li><li><p>Model selection: Choose between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power—switch anytime based on what you need.</p></li></ul><p> </p><p> </p><h2>October 2025</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — October 23, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_7cb25ceb17</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-10-23</guid>
-      <pubDate>Thu, 23 Oct 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude’s memory on Max and Pro plans</p><p>Max plan users can now access Claude’s memory capabilities. This feature will roll out to Pro plans gradually over the next two weeks.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude’s memory on Max and Pro plans</p><p>Max plan users can now access Claude’s memory capabilities. This feature will roll out to Pro plans gradually over the next two weeks.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — October 15, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_0a1ae9effc</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-10-15</guid>
-      <pubDate>Wed, 15 Oct 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Haiku 4.5 launch</p><p>We released our fastest, most cost-efficient model – Claude Haiku 4.5. Our latest small model matches Sonnet 4’s performance on coding, computer use, and agent tasks.</p><p> </p><p>Claude in Chrome updates</p><ul><li><p>Powered by Haiku 4.5: Claude in Chrome now defaults to Haiku 4.5 so it’s a faster, more responsive experience. You can always switch back to Sonnet 4.5.</p></li><li><p>Claude handles image uploads for you: Give Claude an image and tell it where to upload, whether it’s an expense report, form attachment, or a picture upload.</p></li><li><p>Show Claude exactly what you mean: Take a screenshot or drag to highlight specific parts of your screen. Point Claude to the exact button, field, or detail—much faster than describing complex layouts in words.</p></li></ul><p> </p><p> </p><h2>September 2025</h2>]]></description>
-      <content:encoded><![CDATA[<p>Claude Haiku 4.5 launch</p><p>We released our fastest, most cost-efficient model – Claude Haiku 4.5. Our latest small model matches Sonnet 4’s performance on coding, computer use, and agent tasks.</p><p> </p><p>Claude in Chrome updates</p><ul><li><p>Powered by Haiku 4.5: Claude in Chrome now defaults to Haiku 4.5 so it’s a faster, more responsive experience. You can always switch back to Sonnet 4.5.</p></li><li><p>Claude handles image uploads for you: Give Claude an image and tell it where to upload, whether it’s an expense report, form attachment, or a picture upload.</p></li><li><p>Show Claude exactly what you mean: Take a screenshot or drag to highlight specific parts of your screen. Point Claude to the exact button, field, or detail—much faster than describing complex layouts in words.</p></li></ul><p> </p><p> </p><h2>September 2025</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 29, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_a9f162d5e0</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-09-29</guid>
-      <pubDate>Mon, 29 Sep 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Sonnet 4.5 launch</p><p>We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: <a href="https://www.anthropic.com/news/claude-sonnet-4-5">Claude Sonnet 4.5</a>.</p><p> </p><p>Creating and editing files with Claude for Pro plans and mobile</p><p>Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude</a>.</p><p> </p><p>Claude in Chrome updates</p><p>The remaining Max users on our waitlist were granted access to Claude in Chrome, along with the following updates:</p><ul><li><p>Powered by Sonnet 4.5: Claude in Chrome now defaults to Sonnet 4.5, our smartest model yet. Improved for browser tasks, you&#x27;ll notice better reasoning, fewer errors, and more reliable task completion—especially for multi-step workflows.</p></li><li><p>Work across multiple tabs: Claude can now juggle multiple browser tabs at once. Just drag tabs into Claude&#x27;s tab group and it can see and work across all of them simultaneously—no more jumping back and forth to gather information before taking action.</p></li><li><p>Smarter on the sites you use every day: Claude now understands how to navigate Slack, Google Calendar, Gmail, Google Docs, and GitHub without you having to direct every click. Ask Claude to &quot;schedule a meeting&quot; or &quot;update the doc&quot; and it knows what to do—no need to walk it through every step. We’re continuing to improve Claude’s understanding of other popular sites.</p></li><li><p>Get notified when Claude needs you: Turn on notifications and Claude will ping you when it needs your permission or when a task is complete. Now you can switch to other work while Claude handles things in the background.</p></li><li><p>Show Claude exactly what you mean: Upload images or take screenshots of specific screen areas to give Claude precise visual context. Much faster than describing what you&#x27;re looking at.</p></li></ul><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Sonnet 4.5 launch</p><p>We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: <a href="https://www.anthropic.com/news/claude-sonnet-4-5">Claude Sonnet 4.5</a>.</p><p> </p><p>Creating and editing files with Claude for Pro plans and mobile</p><p>Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude</a>.</p><p> </p><p>Claude in Chrome updates</p><p>The remaining Max users on our waitlist were granted access to Claude in Chrome, along with the following updates:</p><ul><li><p>Powered by Sonnet 4.5: Claude in Chrome now defaults to Sonnet 4.5, our smartest model yet. Improved for browser tasks, you&#x27;ll notice better reasoning, fewer errors, and more reliable task completion—especially for multi-step workflows.</p></li><li><p>Work across multiple tabs: Claude can now juggle multiple browser tabs at once. Just drag tabs into Claude&#x27;s tab group and it can see and work across all of them simultaneously—no more jumping back and forth to gather information before taking action.</p></li><li><p>Smarter on the sites you use every day: Claude now understands how to navigate Slack, Google Calendar, Gmail, Google Docs, and GitHub without you having to direct every click. Ask Claude to &quot;schedule a meeting&quot; or &quot;update the doc&quot; and it knows what to do—no need to walk it through every step. We’re continuing to improve Claude’s understanding of other popular sites.</p></li><li><p>Get notified when Claude needs you: Turn on notifications and Claude will ping you when it needs your permission or when a task is complete. Now you can switch to other work while Claude handles things in the background.</p></li><li><p>Show Claude exactly what you mean: Upload images or take screenshots of specific screen areas to give Claude precise visual context. Much faster than describing what you&#x27;re looking at.</p></li></ul><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 18, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_a9aa5ab189</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-09-18</guid>
-      <pubDate>Thu, 18 Sep 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude’s memory on Enterprise plans</p><p>Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information:</p><ul><li><p><a href="https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context">Using Claude’s chat search and memory to build on previous context</a></p></li><li><p><a href="https://support.claude.com/en/articles/12123587-importing-and-exporting-your-memory-from-claude">Importing and exporting your memory from Claude</a></p></li><li><p><a href="https://support.claude.com/en/articles/12260368-using-incognito-chats">Using incognito chats</a> </p></li></ul><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude’s memory on Enterprise plans</p><p>Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information:</p><ul><li><p><a href="https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context">Using Claude’s chat search and memory to build on previous context</a></p></li><li><p><a href="https://support.claude.com/en/articles/12123587-importing-and-exporting-your-memory-from-claude">Importing and exporting your memory from Claude</a></p></li><li><p><a href="https://support.claude.com/en/articles/12260368-using-incognito-chats">Using incognito chats</a> </p></li></ul><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 16, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_3b83c8bd3c</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-09-16</guid>
-      <pubDate>Tue, 16 Sep 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude in Chrome expansion</p><p>Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities:</p><ul><li><p>Long-running workflows: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when you switch tabs (as long as Chrome is open).</p></li><li><p>/slash commands: Save your best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude.</p></li><li><p>Contextual prompt suggestions: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you’re on.</p></li></ul><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude in Chrome expansion</p><p>Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities:</p><ul><li><p>Long-running workflows: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when you switch tabs (as long as Chrome is open).</p></li><li><p>/slash commands: Save your best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude.</p></li><li><p>Contextual prompt suggestions: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you’re on.</p></li></ul><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 11, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_15c9fdd1b5</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-09-11</guid>
-      <pubDate>Thu, 11 Sep 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude’s memory on Team plans and incognito chats for free, Pro, Max, and Team plans</p><p>Claude can now remember relevant context from your chats and will generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following new articles for more information:</p><ul><li><p><a href="https://support.anthropic.com/en/articles/11817273-how-does-claude-s-memory-work">Using Claude’s chat search and memory to build on previous context</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/12123587-importing-and-exporting-your-memory-from-claude">Importing and exporting your memory from Claude</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/12260368-using-incognito-chats">Using incognito chats</a></p><p> </p></li></ul>]]></description>
-      <content:encoded><![CDATA[<p>Claude’s memory on Team plans and incognito chats for free, Pro, Max, and Team plans</p><p>Claude can now remember relevant context from your chats and will generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following new articles for more information:</p><ul><li><p><a href="https://support.anthropic.com/en/articles/11817273-how-does-claude-s-memory-work">Using Claude’s chat search and memory to build on previous context</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/12123587-importing-and-exporting-your-memory-from-claude">Importing and exporting your memory from Claude</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/12260368-using-incognito-chats">Using incognito chats</a></p><p> </p></li></ul>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 9, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_31fa5f1a25</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-09-09</guid>
-      <pubDate>Tue, 09 Sep 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Creating and editing files with Claude</p><p>Claude can now create and edit Excel spreadsheets, PowerPoint slide decks, documents, and PDFs directly in the Claude app. Refer to the following two articles for more information:</p><ul><li><p><a href="https://support.anthropic.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/12143746-create-and-edit-files-with-claude-to-eliminate-hours-of-busy-work">Create and edit files with Claude to eliminate hours of busy work</a> </p></li></ul>]]></description>
-      <content:encoded><![CDATA[<p>Creating and editing files with Claude</p><p>Claude can now create and edit Excel spreadsheets, PowerPoint slide decks, documents, and PDFs directly in the Claude app. Refer to the following two articles for more information:</p><ul><li><p><a href="https://support.anthropic.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/12143746-create-and-edit-files-with-claude-to-eliminate-hours-of-busy-work">Create and edit files with Claude to eliminate hours of busy work</a> </p></li></ul>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — September 3, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_08862df576</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-09-03</guid>
-      <pubDate>Wed, 03 Sep 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Location, maps, and calendar access on Claude for iOS and Android</p><p>Claude can now connect with iOS and Android apps to draft calendar events, help you find locations, and manage reminders (iOS only). See updates to the following two articles for more information:</p><ul><li><p><a href="https://support.anthropic.com/en/articles/11869619-using-claude-with-ios-apps">Using Claude with iOS Apps</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/11869629-using-claude-with-android-apps">Using Claude with Android Apps</a></p><p> </p></li></ul><p> </p><h2>August 2025</h2>]]></description>
-      <content:encoded><![CDATA[<p>Location, maps, and calendar access on Claude for iOS and Android</p><p>Claude can now connect with iOS and Android apps to draft calendar events, help you find locations, and manage reminders (iOS only). See updates to the following two articles for more information:</p><ul><li><p><a href="https://support.anthropic.com/en/articles/11869619-using-claude-with-ios-apps">Using Claude with iOS Apps</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/11869629-using-claude-with-android-apps">Using Claude with Android Apps</a></p><p> </p></li></ul><p> </p><h2>August 2025</h2>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 27, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_d84fb4eda0</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-27</guid>
-      <pubDate>Wed, 27 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Code Execution Tool</p><p>A new API tool that allows Claude to execute Python code in a secure, sandboxed environment. Refer to our docs for more information: <a href="https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/code-execution-tool#upgrade-to-latest-tool-version">Code execution tool</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Code Execution Tool</p><p>A new API tool that allows Claude to execute Python code in a secure, sandboxed environment. Refer to our docs for more information: <a href="https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/code-execution-tool#upgrade-to-latest-tool-version">Code execution tool</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 26, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_8946025878</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-26</guid>
-      <pubDate>Tue, 26 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude in Chrome</p><p>An experimental browser extension that allows Claude to read, click, and navigate websites alongside you. See <a href="https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome">Getting Started with Claude in Chrome</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude in Chrome</p><p>An experimental browser extension that allows Claude to read, click, and navigate websites alongside you. See <a href="https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome">Getting Started with Claude in Chrome</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 21, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_264622cca3</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-21</guid>
-      <pubDate>Thu, 21 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Admin controls for desktop extensions</p><p>Allows Team and Enterprise plans to enable/disable public desktop extensions and upload custom extensions. See <a href="https://support.anthropic.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop#h_17d0fb22f8">Admin Controls for Desktop Extensions</a>.</p><p> </p><p>Making shared artifacts embeddable</p><p>Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Admin controls for desktop extensions</p><p>Allows Team and Enterprise plans to enable/disable public desktop extensions and upload custom extensions. See <a href="https://support.anthropic.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop#h_17d0fb22f8">Admin Controls for Desktop Extensions</a>.</p><p> </p><p>Making shared artifacts embeddable</p><p>Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 20, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_ecf9770e2f</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-20</guid>
-      <pubDate>Wed, 20 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Premium seats with Claude Code for Team and Enterprise plans</p><p>Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code. Refer to the following articles for more information:</p><ul><li><p><a href="https://support.claude.com/en/articles/12004354-purchasing-and-managing-seats">Purchasing and managing seats</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/11845131-using-claude-code-with-your-team-or-enterprise-plan">Using Claude Code with your Team or Enterprise plan</a></p><p> </p></li></ul><p>Extra usage for Team and Enterprise plans</p><p>A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See <a href="https://support.claude.com/en/articles/12005970-extra-usage-for-team-and-enterprise-plans">Extra Usage for Team and Enterprise Plans</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Premium seats with Claude Code for Team and Enterprise plans</p><p>Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code. Refer to the following articles for more information:</p><ul><li><p><a href="https://support.claude.com/en/articles/12004354-purchasing-and-managing-seats">Purchasing and managing seats</a></p></li><li><p><a href="https://support.anthropic.com/en/articles/11845131-using-claude-code-with-your-team-or-enterprise-plan">Using Claude Code with your Team or Enterprise plan</a></p><p> </p></li></ul><p>Extra usage for Team and Enterprise plans</p><p>A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See <a href="https://support.claude.com/en/articles/12005970-extra-usage-for-team-and-enterprise-plans">Extra Usage for Team and Enterprise Plans</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 15, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_b4a02f3a2c</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-15</guid>
-      <pubDate>Fri, 15 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Ability to change monthly Team plan billing to annual</p><p>Allowing Team plan organizations with monthly billing to upgrade to annual billing. See <a href="https://support.claude.com/en/articles/12083917-how-to-change-your-team-plan-from-monthly-to-annual-billing">How to change your Team plan from monthly to annual billing</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Ability to change monthly Team plan billing to annual</p><p>Allowing Team plan organizations with monthly billing to upgrade to annual billing. See <a href="https://support.claude.com/en/articles/12083917-how-to-change-your-team-plan-from-monthly-to-annual-billing">How to change your Team plan from monthly to annual billing</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 12, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_004d90b693</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-12</guid>
-      <pubDate>Tue, 12 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>1M token context window</p><p>The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4, or with custom rate limits. See <a href="https://docs.anthropic.com/en/docs/build-with-claude/context-windows#1m-token-context-window">1M token context window</a> in our docs for more information.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>1M token context window</p><p>The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4, or with custom rate limits. See <a href="https://docs.anthropic.com/en/docs/build-with-claude/context-windows#1m-token-context-window">1M token context window</a> in our docs for more information.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 11, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_c1c4a54f72</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-11</guid>
-      <pubDate>Mon, 11 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Ability to search past conversations</p><p>Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics. See <a href="https://support.anthropic.com/en/articles/10185728-understanding-claude-s-personalization-features#h_4afb5dcf4b">Searching past chats</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Ability to search past conversations</p><p>Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics. See <a href="https://support.anthropic.com/en/articles/10185728-understanding-claude-s-personalization-features#h_4afb5dcf4b">Searching past chats</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 6, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_62941e7319</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-06</guid>
-      <pubDate>Wed, 06 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Code Security Reviews</p><p>Two new cybersecurity features were added to Claude Code:</p><ul><li><p>/security-review command</p></li><li><p>GitHub Actions</p></li></ul><p>See <a href="https://support.anthropic.com/en/articles/11932705-automated-security-reviews-in-claude-code">Automated Security Reviews in Claude Code</a>.</p><p> </p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Code Security Reviews</p><p>Two new cybersecurity features were added to Claude Code:</p><ul><li><p>/security-review command</p></li><li><p>GitHub Actions</p></li></ul><p>See <a href="https://support.anthropic.com/en/articles/11932705-automated-security-reviews-in-claude-code">Automated Security Reviews in Claude Code</a>.</p><p> </p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 5, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_f690076b80</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-05</guid>
-      <pubDate>Tue, 05 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Opus 4.1</p><p>Claude Opus 4.1 (an incremental update to Opus 4) brings enhanced performance as our most capable model for complex reasoning, analysis, and creative tasks.</p><ul><li><p>Read our announcement here: <a href="https://www.anthropic.com/news/claude-opus-4-1">Claude Opus 4.1</a>.</p></li><li><p>Refer to <a href="https://docs.anthropic.com/en/docs/about-claude/models/overview">Models overview</a> for more specific information about Opus 4.1.</p></li></ul>]]></description>
-      <content:encoded><![CDATA[<p>Claude Opus 4.1</p><p>Claude Opus 4.1 (an incremental update to Opus 4) brings enhanced performance as our most capable model for complex reasoning, analysis, and creative tasks.</p><ul><li><p>Read our announcement here: <a href="https://www.anthropic.com/news/claude-opus-4-1">Claude Opus 4.1</a>.</p></li><li><p>Refer to <a href="https://docs.anthropic.com/en/docs/about-claude/models/overview">Models overview</a> for more specific information about Opus 4.1.</p></li></ul>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — August 1, 2025</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_50901c2fd9</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#rss-2025-08-01</guid>
-      <pubDate>Fri, 01 Aug 2025 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Project Sharing</p><p>Enabled project permissions and sharing for Team and Enterprise plans. See <a href="https://support.anthropic.com/en/articles/9519189-project-visibility-and-sharing#h_0b584425bc">Organization-wide sharing</a> for more information.</p><p> </p><p>Note: Refer to <a href="https://docs.anthropic.com/en/release-notes/overview">our docs</a> for historical release notes.</p>Did this answer your question?<h2>Related Articles</h2><ul><li><a href="https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data">How up-to-date is Claude&#x27;s training data?</a></li><li><a href="https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans">How large is the context window on paid Claude plans?</a></li><li><a href="https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork">Organize your tasks with projects in Claude Cowork</a></li><li><a href="https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile">Use Claude Cowork on web, desktop, and mobile</a></li><li><a href="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">How Claude marks AI-generated content</a></li></ul><a href="https://support.claude.com/en/"></a><ul><li><a href="https://www.anthropic.com/product">Product</a></li><li><a href="https://www.anthropic.com/research">Research</a></li><li><a href="https://www.anthropic.com/company">Company</a></li><li><a href="https://www.anthropic.com/news">News</a></li><li><a href="https://www.anthropic.com/careers">Careers</a></li></ul><ul><li><a href="https://www.anthropic.com/terms">Terms of Service - Consumer</a></li><li><a href="https://www.anthropic.com/legal/commercial-terms">Terms of Service - Commercial</a></li><li><a href="https://www.anthropic.com/privacy">Privacy Policy</a></li><li><a href="https://www.anthropic.com/aup">Usage Policy</a></li><li><a href="https://www.anthropic.com/responsible-disclosure-policy">Responsible Disclosure Policy</a></li><li><a href="https://trust.anthropic.com/">Compliance</a></li></ul>]]></description>
-      <content:encoded><![CDATA[<p>Project Sharing</p><p>Enabled project permissions and sharing for Team and Enterprise plans. See <a href="https://support.anthropic.com/en/articles/9519189-project-visibility-and-sharing#h_0b584425bc">Organization-wide sharing</a> for more information.</p><p> </p><p>Note: Refer to <a href="https://docs.anthropic.com/en/release-notes/overview">our docs</a> for historical release notes.</p>Did this answer your question?<h2>Related Articles</h2><ul><li><a href="https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data">How up-to-date is Claude&#x27;s training data?</a></li><li><a href="https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans">How large is the context window on paid Claude plans?</a></li><li><a href="https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork">Organize your tasks with projects in Claude Cowork</a></li><li><a href="https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile">Use Claude Cowork on web, desktop, and mobile</a></li><li><a href="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">How Claude marks AI-generated content</a></li></ul><a href="https://support.claude.com/en/"></a><ul><li><a href="https://www.anthropic.com/product">Product</a></li><li><a href="https://www.anthropic.com/research">Research</a></li><li><a href="https://www.anthropic.com/company">Company</a></li><li><a href="https://www.anthropic.com/news">News</a></li><li><a href="https://www.anthropic.com/careers">Careers</a></li></ul><ul><li><a href="https://www.anthropic.com/terms">Terms of Service - Consumer</a></li><li><a href="https://www.anthropic.com/legal/commercial-terms">Terms of Service - Commercial</a></li><li><a href="https://www.anthropic.com/privacy">Privacy Policy</a></li><li><a href="https://www.anthropic.com/aup">Usage Policy</a></li><li><a href="https://www.anthropic.com/responsible-disclosure-policy">Responsible Disclosure Policy</a></li><li><a href="https://trust.anthropic.com/">Compliance</a></li></ul>]]></content:encoded>
+      <title>Claude updates — Admin API now returns Claude Academy enrollments</title>
+      <link>https://claude.com/changelog/academy-enrollments-in-the-admin-api</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-admin-api-now-returns-claude-academy-enrollments</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Through the Admin API, eligible Claude Enterprise organizations can now read their current members&#39; Claude Academy enrollments, status, and completion dates for courses that count toward the organization.</p>]]></description>
+      <content:encoded><![CDATA[<p>Through the Admin API, eligible Claude Enterprise organizations can now read their current members&#39; Claude Academy enrollments, status, and completion dates for courses that count toward the organization.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/better-time-estimates</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-better-time-estimates-in-claude-opus-5-6-and-claude-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6 now give more realistic estimates of how long their own work will take.</p>]]></description>
+      <content:encoded><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6 now give more realistic estimates of how long their own work will take.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available. Image 2: Claude Opus 5.6 over a green beetle shell, beside Claude Sonnet 5.6 over white leaf veins on blue</p>]]></description>
+      <content:encoded><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available. Image 2: Claude Opus 5.6 over a green beetle shell, beside Claude Sonnet 5.6 over white leaf veins on blue</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Claude Opus 5.6 requires data retention by default</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-claude-opus-5-6-requires-data-retention-by-default</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>If you have zero data retention (ZDR), check whether you&#39;re eligible to keep it before switching.</p>]]></description>
+      <content:encoded><![CDATA[<p>If you have zero data retention (ZDR), check whether you&#39;re eligible to keep it before switching.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Introducing Claude 3D Builds, now in beta</title>
+      <link>https://claude.com/changelog/design-3d-parts-in-claude</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-introducing-claude-3d-builds-now-in-beta</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build. Image 1: A 3D editor window showing a winged unicorn toy model on wheels with gears, on a gray background</p>]]></description>
+      <content:encoded><![CDATA[<p>Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build. Image 1: A 3D editor window showing a winged unicorn toy model on wheels with gears, on a gray background</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/structured-outputs-v2</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-structured-outputs-change-on-claude-opus-5-6-and-claude-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.</p>]]></description>
+      <content:encoded><![CDATA[<p>Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Thinking is always on in Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-thinking-is-always-on-in-claude-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Claude Sonnet 5.6 always has thinking on, so update any requests that skip up-front thinking before you switch.</p>]]></description>
+      <content:encoded><![CDATA[<p>Claude Sonnet 5.6 always has thinking on, so update any requests that skip up-front thinking before you switch.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/thinking-summaries-no-longer-stream</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-thinking-summaries-no-longer-stream-on-claude-opus-5-6-and-claude-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>On Claude Opus 5.6 and Claude Sonnet 5.6, each summary of Claude&#39;s thinking now arrives all at once.</p>]]></description>
+      <content:encoded><![CDATA[<p>On Claude Opus 5.6 and Claude Sonnet 5.6, each summary of Claude&#39;s thinking now arrives all at once.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — You can now choose a model and effort level in Claude Duet</title>
+      <link>https://claude.com/changelog/choose-claude-duet-model-on-more-plans</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-you-can-now-choose-a-model-and-effort-level-in-claude-duet</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.</p>]]></description>
+      <content:encoded><![CDATA[<p>Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Also shipped this week: December 14–18</title>
+      <link>https://claude.com/changelog/also-shipped-december-14-2026</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-19-also-shipped-this-week-december-14-18</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Developers can now use the keyboard to select text and open links in Claude Code&#39;s fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.</p>]]></description>
+      <content:encoded><![CDATA[<p>Developers can now use the keyboard to select text and open links in Claude Code&#39;s fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Auto mode changes on February 16, 2027</title>
+      <link>https://claude.com/changelog/auto-mode-changes-february-16</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-auto-mode-changes-on-february-16-2027</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Update your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.</p>]]></description>
+      <content:encoded><![CDATA[<p>Update your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Claude can now see images returned through the MCP connector</title>
+      <link>https://claude.com/changelog/mcp-tool-images-on-the-messages-api</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-claude-can-now-see-images-returned-through-the-mcp-connector</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>In beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.</p>]]></description>
+      <content:encoded><![CDATA[<p>In beta on the Messages API, Claude now gets the actual image when a tool on a remote MCP server returns one, instead of a line of text.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Have Claude find verification codes on Team plans</title>
+      <link>https://claude.com/changelog/claude-finds-verification-codes</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-have-claude-find-verification-codes-on-team-plans</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK. Image 5: Verification code card showing a found code, with Dismiss, Type it instead and Fill in buttons</p>]]></description>
+      <content:encoded><![CDATA[<p>On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK. Image 5: Verification code card showing a found code, with Dismiss, Type it instead and Fill in buttons</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Privacy mode for Personal Finance is now available</title>
+      <link>https://claude.com/changelog/personal-finance-privacy-mode</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-privacy-mode-for-personal-finance-is-now-available</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>You can now open Personal Finance, in beta, without showing your balances to everyone nearby. Image 3: A Personal Finance screen in beta with its widgets hidden behind a privacy banner</p>]]></description>
+      <content:encoded><![CDATA[<p>You can now open Personal Finance, in beta, without showing your balances to everyone nearby. Image 3: A Personal Finance screen in beta with its widgets hidden behind a privacy banner</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Project tags is now generally available</title>
+      <link>https://claude.com/changelog/project-tags-is-now-generally-available</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-project-tags-is-now-generally-available</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.</p>]]></description>
+      <content:encoded><![CDATA[<p>Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Saved logins for Claude&apos;s browser tasks</title>
+      <link>https://claude.com/changelog/saved-logins-for-browser-tasks</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-saved-logins-for-claude-s-browser-tasks</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>You can now save a login once, and on later visits Claude&#39;s cloud browser can sign in to that site for you. Image 4: A chat request to reorder from a site, then a card asking to let Claude sign in with a saved login</p>]]></description>
+      <content:encoded><![CDATA[<p>You can now save a login once, and on later visits Claude&#39;s cloud browser can sign in to that site for you. Image 4: A chat request to reorder from a site, then a card asking to let Claude sign in with a saved login</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Skills from MCP servers are now generally available</title>
+      <link>https://claude.com/changelog/skills-from-mcp-servers-are-generally-available</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-skills-from-mcp-servers-are-now-generally-available</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.</p>]]></description>
+      <content:encoded><![CDATA[<p>Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — The self-hosted Agent Proxy for Claude Code is now available in beta</title>
+      <link>https://claude.com/changelog/proxy-for-self-hosted-claude-code</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-the-self-hosted-agent-proxy-for-claude-code-is-now-available-in-beta</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services&#39; credentials.</p>]]></description>
+      <content:encoded><![CDATA[<p>The self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services&#39; credentials.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — Transfer files with connectors</title>
+      <link>https://claude.com/changelog/files-now-work-with-connectors</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-transfer-files-with-connectors</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Now generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.</p>]]></description>
+      <content:encoded><![CDATA[<p>Now generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — You can now enter PINs and API keys in a secure form</title>
+      <link>https://claude.com/changelog/secure-form-pins-and-api-keys</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-you-can-now-enter-pins-and-api-keys-in-a-secure-form</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>During a browser task, you can now enter PINs and API keys in a secure form instead of the chat.</p>]]></description>
+      <content:encoded><![CDATA[<p>During a browser task, you can now enter PINs and API keys in a secure form instead of the chat.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
