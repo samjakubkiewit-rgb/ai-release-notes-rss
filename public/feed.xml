@@ -5,9 +5,17 @@
     <link>https://claude.com/changelog</link>
     <description>Claude features and improvements.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:30:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:35:53 GMT</lastBuildDate>
     <generator>Release notes RSS generator</generator>
     <atom:link href="https://samjakubkiewit-rgb.github.io/ai-release-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude updates — Projects can now message each other</title>
+      <link>https://claude.com/changelog/projects-can-message-each-other</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-22-projects-can-now-message-each-other</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans. Image 1: Project chat where Website launch asks Newsletter a question and gets its answer back, on peach</p>]]></description>
+      <content:encoded><![CDATA[<p>You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans. Image 1: Project chat where Website launch asks Newsletter a question and gets its answer back, on peach</p>]]></content:encoded>
+    </item>
     <item>
       <title>Claude updates — Admin API now returns Claude Academy enrollments</title>
       <link>https://claude.com/changelog/academy-enrollments-in-the-admin-api</link>
@@ -29,8 +37,8 @@
       <link>https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6</link>
       <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available. Image 2: Claude Opus 5.6 over a green beetle shell, beside Claude Sonnet 5.6 over white leaf veins on blue</p>]]></description>
-      <content:encoded><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available. Image 2: Claude Opus 5.6 over a green beetle shell, beside Claude Sonnet 5.6 over white leaf veins on blue</p>]]></content:encoded>
+      <description><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available. Image 3: Claude Opus 5.6 over a green beetle shell, beside Claude Sonnet 5.6 over white leaf veins on blue</p>]]></description>
+      <content:encoded><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available. Image 3: Claude Opus 5.6 over a green beetle shell, beside Claude Sonnet 5.6 over white leaf veins on blue</p>]]></content:encoded>
     </item>
     <item>
       <title>Claude updates — Claude Opus 5.6 requires data retention by default</title>
@@ -45,8 +53,8 @@
       <link>https://claude.com/changelog/design-3d-parts-in-claude</link>
       <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-introducing-claude-3d-builds-now-in-beta</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build. Image 1: A 3D editor window showing a winged unicorn toy model on wheels with gears, on a gray background</p>]]></description>
-      <content:encoded><![CDATA[<p>Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build. Image 1: A 3D editor window showing a winged unicorn toy model on wheels with gears, on a gray background</p>]]></content:encoded>
+      <description><![CDATA[<p>Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build. Image 2: A 3D editor window showing a winged unicorn toy model on wheels with gears, on a gray background</p>]]></description>
+      <content:encoded><![CDATA[<p>Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build. Image 2: A 3D editor window showing a winged unicorn toy model on wheels with gears, on a gray background</p>]]></content:encoded>
     </item>
     <item>
       <title>Claude updates — Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6</title>
@@ -55,6 +63,14 @@
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <description><![CDATA[<p>Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.</p>]]></description>
       <content:encoded><![CDATA[<p>Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude updates — The experimental advisor in Claude Code turns off in January</title>
+      <link>https://claude.com/changelog/claude-code-advisor-turns-off-by-default</link>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-the-experimental-advisor-in-claude-code-turns-off-in-january</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic&#39;s own API and apps, and for now you can turn it back on with an environment variable.</p>]]></description>
+      <content:encoded><![CDATA[<p>Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic&#39;s own API and apps, and for now you can turn it back on with an environment variable.</p>]]></content:encoded>
     </item>
     <item>
       <title>Claude updates — Thinking is always on in Claude Sonnet 5.6</title>
@@ -109,40 +125,24 @@
       <link>https://claude.com/changelog/claude-finds-verification-codes</link>
       <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-have-claude-find-verification-codes-on-team-plans</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK. Image 5: Verification code card showing a found code, with Dismiss, Type it instead and Fill in buttons</p>]]></description>
-      <content:encoded><![CDATA[<p>On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK. Image 5: Verification code card showing a found code, with Dismiss, Type it instead and Fill in buttons</p>]]></content:encoded>
+      <description><![CDATA[<p>On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK. Image 6: Verification code card showing a found code, with Dismiss, Type it instead and Fill in buttons</p>]]></description>
+      <content:encoded><![CDATA[<p>On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK. Image 6: Verification code card showing a found code, with Dismiss, Type it instead and Fill in buttons</p>]]></content:encoded>
     </item>
     <item>
       <title>Claude updates — Privacy mode for Personal Finance is now available</title>
       <link>https://claude.com/changelog/personal-finance-privacy-mode</link>
       <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-privacy-mode-for-personal-finance-is-now-available</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>You can now open Personal Finance, in beta, without showing your balances to everyone nearby. Image 3: A Personal Finance screen in beta with its widgets hidden behind a privacy banner</p>]]></description>
-      <content:encoded><![CDATA[<p>You can now open Personal Finance, in beta, without showing your balances to everyone nearby. Image 3: A Personal Finance screen in beta with its widgets hidden behind a privacy banner</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — Project tags is now generally available</title>
-      <link>https://claude.com/changelog/project-tags-is-now-generally-available</link>
-      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-project-tags-is-now-generally-available</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.</p>]]></description>
-      <content:encoded><![CDATA[<p>Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.</p>]]></content:encoded>
+      <description><![CDATA[<p>You can now open Personal Finance, in beta, without showing your balances to everyone nearby. Image 4: A Personal Finance screen in beta with its widgets hidden behind a privacy banner</p>]]></description>
+      <content:encoded><![CDATA[<p>You can now open Personal Finance, in beta, without showing your balances to everyone nearby. Image 4: A Personal Finance screen in beta with its widgets hidden behind a privacy banner</p>]]></content:encoded>
     </item>
     <item>
       <title>Claude updates — Saved logins for Claude&apos;s browser tasks</title>
       <link>https://claude.com/changelog/saved-logins-for-browser-tasks</link>
       <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-saved-logins-for-claude-s-browser-tasks</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>You can now save a login once, and on later visits Claude&#39;s cloud browser can sign in to that site for you. Image 4: A chat request to reorder from a site, then a card asking to let Claude sign in with a saved login</p>]]></description>
-      <content:encoded><![CDATA[<p>You can now save a login once, and on later visits Claude&#39;s cloud browser can sign in to that site for you. Image 4: A chat request to reorder from a site, then a card asking to let Claude sign in with a saved login</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Claude updates — Skills from MCP servers are now generally available</title>
-      <link>https://claude.com/changelog/skills-from-mcp-servers-are-generally-available</link>
-      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-18-skills-from-mcp-servers-are-now-generally-available</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.</p>]]></description>
-      <content:encoded><![CDATA[<p>Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.</p>]]></content:encoded>
+      <description><![CDATA[<p>You can now save a login once, and on later visits Claude&#39;s cloud browser can sign in to that site for you. Image 5: A chat request to reorder from a site, then a card asking to let Claude sign in with a saved login</p>]]></description>
+      <content:encoded><![CDATA[<p>You can now save a login once, and on later visits Claude&#39;s cloud browser can sign in to that site for you. Image 5: A chat request to reorder from a site, then a card asking to let Claude sign in with a saved login</p>]]></content:encoded>
     </item>
     <item>
       <title>Claude updates — The self-hosted Agent Proxy for Claude Code is now available in beta</title>
