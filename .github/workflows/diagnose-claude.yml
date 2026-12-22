@@ -1,0 +1,21 @@
+name: Diagnose Claude source
+on:
+  push:
+    branches: [codex/diagnose-openai-feed]
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect responses
+        run: |
+          node --input-type=module <<'NODE'
+          for (const url of ["https://support.claude.com/en/articles/12138966-release-notes", "https://r.jina.ai/http://support.claude.com/en/articles/12138966-release-notes"]) {
+            const r = await fetch(url, {headers: {"User-Agent": "ReleaseNotesRSS/2.0 (+GitHub Pages feed generator)"}});
+            const body = await r.text();
+            console.log("SOURCE", url, "STATUS", r.status, "LENGTH", body.length);
+            if (url.includes("r.jina.ai")) console.log(body.slice(0,16000));
+            else { console.log("HEADINGS", JSON.stringify([...body.matchAll(/<h[1-6]\\b[^>]*>[\\s\\S]*?<\\/h[1-6]>/gi)].slice(0,25).map(x=>x[0]))); console.log("EXCERPT",body.slice(0,3000)); }
+          }
+          NODE
