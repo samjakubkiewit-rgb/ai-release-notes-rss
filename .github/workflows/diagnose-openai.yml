@@ -1,0 +1,22 @@
+name: Diagnose OpenAI source
+on:
+  push:
+    branches: [codex/diagnose-openai-feed]
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Capture Jina response
+        run: |
+          node --input-type=module <<'NODE'
+          const url = "https://r.jina.ai/http://openai.com/products/release-notes/";
+          const response = await fetch(url, {headers: {"User-Agent": "ReleaseNotesRSS/2.0 (+GitHub Pages feed generator)"}});
+          const body = await response.text();
+          console.log("Status:", response.status, "Content-Type:", response.headers.get("content-type"), "Length:", body.length);
+          console.log("Response excerpt:\n" + body.slice(0, 25000));
+          NODE
