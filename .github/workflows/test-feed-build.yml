@@ -1,0 +1,17 @@
+name: Test feed build
+on:
+  push:
+    branches: [codex/diagnose-openai-feed]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run build
+        env:
+          PAGES_BASE_URL: https://samjakubkiewit-rgb.github.io/ai-release-notes-rss
