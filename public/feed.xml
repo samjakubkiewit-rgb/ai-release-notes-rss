@@ -5,7 +5,7 @@
     <link>https://claude.com/changelog</link>
     <description>Claude features and improvements.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:35:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:41:33 GMT</lastBuildDate>
     <generator>Release notes RSS generator</generator>
     <atom:link href="https://samjakubkiewit-rgb.github.io/ai-release-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -41,12 +41,12 @@
       <content:encoded><![CDATA[<p>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available. Image 3: Claude Opus 5.6 over a green beetle shell, beside Claude Sonnet 5.6 over white leaf veins on blue</p>]]></content:encoded>
     </item>
     <item>
-      <title>Claude updates — Claude Opus 5.6 requires data retention by default</title>
+      <title>Claude updates — Claude Opus 5.6 and data retention</title>
       <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
-      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-claude-opus-5-6-requires-data-retention-by-default</guid>
+      <guid isPermaLink="false">https://claude.com/changelog#rss-2026-12-21-claude-opus-5-6-and-data-retention</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <description><![CDATA[<p>If you have zero data retention (ZDR), check whether you&#39;re eligible to keep it before switching.</p>]]></description>
-      <content:encoded><![CDATA[<p>If you have zero data retention (ZDR), check whether you&#39;re eligible to keep it before switching.</p>]]></content:encoded>
+      <description><![CDATA[<p>How data retention works with Opus 5.6 for businesses. Consumer plans don&#39;t change.</p>]]></description>
+      <content:encoded><![CDATA[<p>How data retention works with Opus 5.6 for businesses. Consumer plans don&#39;t change.</p>]]></content:encoded>
     </item>
     <item>
       <title>Claude updates — Introducing Claude 3D Builds, now in beta</title>
