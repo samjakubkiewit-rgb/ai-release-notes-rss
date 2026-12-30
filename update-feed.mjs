@@ -1,6 +1,7 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { entriesFromChangelogMarkdown } from "./changelog.mjs";
 import { entriesFromDatedHtml, entriesFromDatedMarkdown, entriesFromInlineDatedMarkdown, renderFeed } from "./worker.mjs";
+import { preserveProductItems } from "./product-fallback.mjs";
 
 const urls = {
   claude: "https://claude.com/changelog",
@@ -32,7 +33,7 @@ const [claudeMarkdown, microsoftHtml, chatgptMarkdown, enterpriseEduMarkdown, mo
   fetchText(urls.chatgptReader),
   fetchText(urls.enterpriseEduReader),
   fetchText(urls.modelsReader),
-  fetchText(urls.openaiReader),
+  fetchText(urls.openaiReader).catch(error => { console.warn(`OpenAI product source unavailable: ${error.message}`); return null; }),
 ]);
 
 const claudeEntries = entriesFromChangelogMarkdown(claudeMarkdown, {
@@ -41,8 +42,15 @@ const claudeEntries = entriesFromChangelogMarkdown(claudeMarkdown, {
 const microsoftEntries = entriesFromDatedHtml(microsoftHtml, {
   sourceUrl: urls.microsoft, headingLevel: 2, titlePrefix: "Microsoft 365 Copilot updates",
 });
+let productEntries = [];
+try {
+  if (!openaiMarkdown) throw new Error("empty or unavailable response");
+  productEntries = entriesFromChangelogMarkdown(openaiMarkdown, { sourceUrl: urls.openai, titlePrefix: "OpenAI" });
+} catch (error) {
+  console.warn(`OpenAI product entries unavailable; preserving the previous product entries: ${error.message}`);
+}
 const openaiEntries = [
-  ...entriesFromChangelogMarkdown(openaiMarkdown, { sourceUrl: urls.openai, titlePrefix: "OpenAI" }),
+  ...productEntries,
   ...entriesFromDatedMarkdown(chatgptMarkdown, {
     sourceUrl: urls.chatgpt, titlePrefix: "ChatGPT release notes",
   }),
@@ -70,6 +78,12 @@ const feeds = [
   })],
 ];
 
+if (!productEntries.length) {
+  const previous = await readFile("public/openai.xml", "utf8");
+  const feed = feeds.find(([name]) => name === "openai.xml");
+  feed[1] = preserveProductItems(feed[1], previous, urls.openai);
+}
+
 await mkdir("public", { recursive: true });
 for (const [filename, xml] of feeds) await writeFile(`public/${filename}`, xml, "utf8");
 await writeFile("public/index.html", `<!doctype html><meta charset="utf-8"><title>AI release-note feeds</title>
@@ -84,3 +98,5 @@ console.log(JSON.stringify({
   microsoft: microsoftEntries.length,
   openai: openaiEntries.length,
 }));
+
+
